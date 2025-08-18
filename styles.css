@@ -62,16 +62,16 @@ section {
 }
 
 .skills-table {
-    background-color: #965A58;      /* New background color */
-    color: #f2e9e4;                 /* New text color */
-    font-family: 'Silkscreen', serif; /* New font */
+    background-color: #965A58;      
+    color: #f2e9e4;                 
+    font-family: 'Silkscreen', serif; 
     border-radius: 10px;
     overflow: hidden;
 }
 
 .skills-table th, .skills-table td {
-    background-color: #6B2F2D;      /* Header/cell background */
-    color: #B9FEFE;                 /* Header/cell text color */
+    background-color: #6B2F2D;      
+    color: #B9FEFE;                 
     font-family: 'Silkscreen', serif;
     font-size: 1.1em;
     padding: 12px;
@@ -79,8 +79,8 @@ section {
 }
 
 .skills-table thead th {
-    background-color: #EBCFCE;      /* Header background */
-    color: #0B224C;                 /* Header text color */
+    background-color: #EBCFCE;      
+    color: #0B224C;                 
     font-size: 1.2em;
 }
 

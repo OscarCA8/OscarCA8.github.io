@@ -1,11 +1,11 @@
 document.getElementById("form-name").addEventListener("submit", function(e) {
     e.preventDefault();
-    const nombre = document.getElementById("name").value.trim();
+    const name = document.getElementById("name").value.trim();
 
-    if (nombre !== "") {
-        document.getElementById("welcome-message").textContent = `Mucho gusto, ${nombre}. 
-        Esta es una página personal donde comparto información sobre mí, mis intereses/hobbies y cómo puedes contactarme.
-        Sin más que agregar, espero que disfrutes de la página y comencemos.`;
+    if (name !== "") {
+        document.getElementById("welcome-message").textContent = `Nice to meet you, ${name}.
+This is a personal website where I share information about myself, my interests/hobbies, skills and how you can see my projects.
+Without further ado, I hope you enjoy the website. Let's get started!`;
         document.getElementById("form-name").style.display = "none";
     }
 });
